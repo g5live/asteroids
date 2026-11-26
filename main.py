@@ -1,5 +1,6 @@
 import sys
 import random
+from pathlib import Path
 import pygame
 from constants import *
 from logger import log_state, log_event
@@ -151,6 +152,8 @@ def game_over_screen(screen: pygame.Surface, font_title: pygame.font.Font, font_
 def main() -> None:
     pygame.init()
     pygame.display.set_caption("G5LIVE | Asteroids")
+    icon_path = Path(__file__).resolve().parent / "assets" / "brand" / "g5-mark.png"
+    pygame.display.set_icon(pygame.image.load(str(icon_path)))
     pygame.font.init()
 
     screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT))
