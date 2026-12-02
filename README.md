@@ -1,10 +1,10 @@
-<img src="assets/brand/g5live.svg" width="480" alt="G5LIVE — Build · Understand · Apply">
+<img src="assets/brand/g5_boot.jpg" width="480" alt="G5LIVE — Boot · Create · Deploy">
 
 # Asteroids
 
 A Python/Pygame game started through Boot.dev's guided Asteroids project, then extended with weapons, shields, scoring and a five-level survival campaign.
 
-**Build · Understand · Apply.** It gives me a practical way to explore Python classes, vectors, collisions and game state. Further development is an optional side project alongside my main cybersecurity goals.
+**Boot · Create · Deploy.** It gives me a practical way to explore Python classes, vectors, collisions and game state. Further development is an optional side project alongside my main cybersecurity goals.
 
 ## Run the game
 
